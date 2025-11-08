@@ -14,9 +14,9 @@ export default function App() {
         <main className="max-w-7xl mx-auto p-6 sm:p-10">
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/" element={<CoursesPage />} />
-            <Route path="/" element={<PricingPage />} />
-            <Route path="/" element={<AboutPage />} />
+            <Route path="/CoursesPage" element={<CoursesPage />} />
+            <Route path="/PriscingPage" element={<PricingPage />} />
+            <Route path="/AboutPage" element={<AboutPage />} />
           </Routes>
         </main>
       </div>
